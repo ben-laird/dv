@@ -65,6 +65,9 @@ const GATES: Gate[] = [
   // Doc-lint: JSDoc on the public surface + no private-type leaks. NOT part
   // of fmt/lint/check; a public-API change that trips it must fail here.
   taskGate("doc:lint", "doc:lint"),
+  // The vendored .claude/ layout checker: its own tests, then this repo.
+  taskGate("claude:test", "claude:test"),
+  taskGate("claude:check", "claude:check"),
   // --- dv-specific (dogfood) gates: run the CLI against this repo ---
   dvGate("dv validate", "validate", "--json"),
   dvGate(

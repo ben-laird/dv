@@ -16,7 +16,9 @@
       "!**/dist",
       "!**/.vitepress/cache",
       "!**/.vitepress/dist",
-      "!**/deno.lock"
+      "!**/deno.lock",
+      "!.github/scripts/claude-layout.ts",
+      "!.github/scripts/claude-layout.test.ts"
     ]
   },
   "formatter": {
