@@ -126,7 +126,7 @@ export interface Plan {
 // no `.transform()` calls — `z.toJSONSchema()` cannot represent them.
 // The Plan is already camelCased internally so the parser-shape schema
 // is just a re-export; the pair is kept for symmetry with config and
-// records (.claude/CONVENTIONS.md § Schemas).
+// records (.claude/rules/conventions.md § Schemas).
 
 const SEMVER_PATTERN =
   /^[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z.-]+)?(\+[0-9A-Za-z.-]+)?$/;

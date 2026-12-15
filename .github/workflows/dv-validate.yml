@@ -52,5 +52,5 @@ jobs:
       # No "install dv" step is needed: the dv-specific gates invoke
       # apps/cli/src/main.ts directly (see the script). One failing gate
       # fails the job, with that gate's output dumped.
-      - name: verify (fmt, lint, check, test, schemas, publish, doc, dv validate/verify, docs build)
+      - name: verify (fmt, lint, check, test, schemas, publish, doc, claude layout, dv validate/verify, docs build)
         run: deno task verify

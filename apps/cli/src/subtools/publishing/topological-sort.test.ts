@@ -2,7 +2,7 @@ import { assertEquals } from "@std/assert";
 import { topologicalSort } from "./topological-sort.ts";
 
 // Pure-function tests for the dep-graph sort used by `dv release`
-// to order publishes. Given/When/Then per CONVENTIONS.md.
+// to order publishes. Given/When/Then per .claude/rules/conventions.md.
 
 interface FakeNode {
   name: string;
