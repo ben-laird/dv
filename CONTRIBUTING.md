@@ -112,7 +112,7 @@ dv uses plain [GitHub Flow](https://docs.github.com/en/get-started/using-github/
 
 ## Daily tasks
 
-The full list lives in [.claude/CONVENTIONS.md](.claude/CONVENTIONS.md).
+The full list lives in [.claude/rules/conventions.md](.claude/rules/conventions.md).
 The ones you'll use most:
 
 | Task | What it does |
@@ -134,7 +134,7 @@ The ones you'll use most:
   vocabulary, algebra, decision rationale. Edit these if you're
   changing dv's *behavior* or *contract*. Don't edit them just to
   reword something — they're the team's source of truth, kept terse.
-- **[.claude/CONVENTIONS.md](.claude/CONVENTIONS.md)** — engineering
+- **[.claude/rules/conventions.md](.claude/rules/conventions.md)** — engineering
   conventions (toolchain, test layout, the Zod → JSON Schema flow).
 - **[ROADMAP.md](ROADMAP.md)** — what's deferred and why.
 

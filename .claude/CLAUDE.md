@@ -24,6 +24,10 @@ the target.
 - `specs/plugin-contract.md` — extension surface (any executable can be a plugin)
 - `apps/cli/schemas/` — versioned JSON Schema drafts: config, plugin-responses, plan
 - `specs/v1-scope.md` — what's in v1, what's deferred, in what order to build
+- `.claude/rules/conventions.md` — engineering conventions (toolchain, test
+  layout, TypeScript style). It loads automatically when you work under
+  `apps/`, `packages/`, `tools/`, `examples/` or `.github/scripts/`; read it
+  directly for work outside those paths.
 
 ## Working agreement
 
