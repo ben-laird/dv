@@ -18,3 +18,8 @@ apps/docs/.vitepress/dist/
 
 # Local planning scratch (per-session todo/lessons), not a project artifact
 /tasks/
+
+# Claude Code: per-user settings, agent worktrees, personal instructions
+.claude/settings.local.json
+.claude/worktrees/
+CLAUDE.local.md
